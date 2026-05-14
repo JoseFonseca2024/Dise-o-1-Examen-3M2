@@ -1,0 +1,6 @@
+@SistemaComercialContable_HostAddress = http://localhost:5114
+
+GET {{SistemaComercialContable_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Inicio Conjunto",
+    "Projects": [
+      {
+        "Path": "SistemaComercialContable\\SistemaComercialContable.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

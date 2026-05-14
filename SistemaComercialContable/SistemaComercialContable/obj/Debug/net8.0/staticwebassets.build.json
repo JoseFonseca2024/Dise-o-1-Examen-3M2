@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "0sCUcfySEW1JcaYhGNaDF3GEdsoX1UQPF6inNxXxgnE=",
+  "Source": "SistemaComercialContable",
+  "BasePath": "_content/SistemaComercialContable",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

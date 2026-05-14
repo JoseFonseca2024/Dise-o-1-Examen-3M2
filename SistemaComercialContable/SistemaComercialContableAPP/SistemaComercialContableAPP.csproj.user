@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\AsientosContables\FormsAsientosContables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Cajas\FormCajas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CatalogoCuentas\ActualizarCuenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CatalogoCuentas\CatalogodeCuentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CatalogoCuentas\CrearCuenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Control de Usuarios\FormControldeUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Control de Usuarios\RegistrodePerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Control de Usuarios\RegistrodeUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CrearUsuarioIncial\Registro Inicial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Empresa\FormEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Entidades Externas\FormClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormulariodeEmergencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Inventario\FormCatalogoPorSucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Inventario\FormProductosyCategoriasGenerales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LibrosContables\FormLibrosContables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Perfil\FormPerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Sucursales\FormSucursales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\catalogoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\catalogoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\libroscontables\\librosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\libroscontables\\librosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\libroscontables\\formlibroscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\controllers\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\controllers\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\libroscontablesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\libroscontablesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\interfaces\\ilibroscontablesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\interfaces\\ilibroscontablesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\libroscontables\\librodiariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\libroscontables\\librodiariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\libroscontables\\libromayor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\libroscontables\\libromayor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\asientoscontables\\formsasientoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\asientoscontables\\formsasientoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\controllers\\libroscontablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\controllers\\libroscontablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\interfaces\\ilibroscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\interfaces\\ilibroscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\libroscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\libroscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\libroscontablesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\libroscontablesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\interfaces\\ilibroscontablesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\interfaces\\ilibroscontablesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\libros contables\\libromayor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\libros contables\\libromayor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\libros contables\\librodiariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\libros contables\\librodiariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\controllers\\asientocontablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\controllers\\asientocontablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\asientocontableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\asientocontableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\asientocontabledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\asientocontabledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\asientoscontbales\\detalleasientocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\asientoscontbales\\detalleasientocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\asientoscontbales\\asientocontablecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\asientoscontbales\\asientocontablecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\asientocontablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\asientocontablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\catalogocuentasdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\catalogocuentasdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\asientoscontables\\asientoscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\asientoscontables\\asientoscontablesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\asientoscontables\\formsasientoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\asientoscontables\\formsasientoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\catalogocuenta\\catalogocuentacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\catalogocuenta\\catalogocuentacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\asientocontable\\detalleasientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\asientocontable\\detalleasientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\asientoscontbales\\detalleasientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\asientoscontbales\\detalleasientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\asientocontable\\detalleasientocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\asientocontable\\detalleasientocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\asientocontable\\asientocontabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\asientocontable\\asientocontabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\asientocontable\\asientocontablecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\asientocontable\\asientocontablecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\asientoscontbales\\asientocontabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\asientoscontbales\\asientocontabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\iasientocontablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\iasientocontablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\interfaces\\iasientocontableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\interfaces\\iasientocontableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\interfaces\\iasientocontabledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\interfaces\\iasientocontabledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\models\\asientoscontable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\models\\asientoscontable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\producto\\actualizarstockconfigdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\producto\\actualizarstockconfigdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\producto\\actualizarstockminmaxdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\producto\\actualizarstockminmaxdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\inventario\\actualizarstockconfigdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\inventario\\actualizarstockconfigdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\productodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\productodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\inventario\\formcatalogoporsucursal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\cajas\\formcajas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\cajas\\formcajas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\forms\\control de usuarios\\formcontroldeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\forms\\control de usuarios\\formcontroldeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\inventario\\inventariosucursaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\inventario\\inventariosucursaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\producto\\inventariosucursaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\producto\\inventariosucursaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\producto\\inicializarstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\producto\\inicializarstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\inventario\\inicializarstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\inventario\\inicializarstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\repository\\interfaces\\iproductorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\repository\\interfaces\\iproductorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\services\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\services\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\interfaces\\iproductodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\interfaces\\iproductodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dto\\inventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dto\\inventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\dao\\cajadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\dao\\cajadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontableapp\\models\\dto\\producto\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3B2865-FAF9-458D-85EC-950B857C0F73}|SistemaComercialContableAPP\\SistemaComercialContableAPP.csproj|solutionrelative:sistemacomercialcontableapp\\models\\dto\\producto\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\models\\kardexinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\models\\kardexinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|c:\\users\\usuario\\documents\\uni\\2026\\base de datos ii\\examen\\version2\\sistemacomercialcontable\\sistemacomercialcontable\\models\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F5D70B-9CFC-43CA-BF80-EE218E721F53}|SistemaComercialContable\\SistemaComercialContable.csproj|solutionrelative:sistemacomercialcontable\\models\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatalogoService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\CatalogoService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\CatalogoService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\CatalogoService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\CatalogoService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIA6wBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:06:16.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\MainForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:51:46.874Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowLUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:51:53.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormLibrosContables.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:48:48.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormLibrosContables.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.Designer.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.Designer.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.Designer.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:48:37.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LibrosService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\LibrosService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\LibrosContables\\LibrosService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\LibrosService.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\LibrosContables\\LibrosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:49:27.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLibrosContables.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\LibrosContables\\FormLibrosContables.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:48:33.976Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "APIClient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Controllers\\APIClient.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Controllers\\APIClient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Controllers\\APIClient.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Controllers\\APIClient.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAzwDAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:12:50.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibrosContablesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\LibrosContablesRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\LibrosContablesRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\LibrosContablesRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\LibrosContablesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:37:24.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LibroMayor.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroMayor.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroMayor.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroMayor.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroMayor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:36:44.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LibroDiarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroDiarioDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroDiarioDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroDiarioDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\LibrosContables\\LibroDiarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:36:04.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ILibrosContablesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\ILibrosContablesRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\ILibrosContablesRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\ILibrosContablesRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\ILibrosContablesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:35:26.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormsAsientosContables.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:25:29.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LibrosContablesController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\LibrosContablesController.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Controllers\\LibrosContablesController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\LibrosContablesController.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Controllers\\LibrosContablesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:08:14.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ILibrosContablesService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\ILibrosContablesService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\Interfaces\\ILibrosContablesService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\ILibrosContablesService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\Interfaces\\ILibrosContablesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:07:37.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LibrosContablesService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\LibrosContablesService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\LibrosContablesService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\LibrosContablesService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\LibrosContablesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:06:31.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LibrosContablesDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\LibrosContablesDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\LibrosContablesDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\LibrosContablesDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\LibrosContablesDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:05:03.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ILibrosContablesDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\ILibrosContablesDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\Interfaces\\ILibrosContablesDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\ILibrosContablesDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\Interfaces\\ILibrosContablesDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:03:17.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LibroMayor.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Libros Contables\\LibroMayor.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Libros Contables\\LibroMayor.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Libros Contables\\LibroMayor.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Libros Contables\\LibroMayor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:58:45.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LibroDiarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Libros Contables\\LibroDiarioDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Libros Contables\\LibroDiarioDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Libros Contables\\LibroDiarioDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Libros Contables\\LibroDiarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:57:43.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AsientoContablesController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\AsientoContablesController.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Controllers\\AsientoContablesController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\AsientoContablesController.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Controllers\\AsientoContablesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:32:17.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AsientoContableService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\AsientoContableService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\AsientoContableService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\AsientoContableService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\AsientoContableService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:31:26.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AsientoContableDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\AsientoContableDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\AsientoContableDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\AsientoContableDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\AsientoContableDAO.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAkwM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:21:50.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DetalleAsientoCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoCreateDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoCreateDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoCreateDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:39:23.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AsientoContableCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableCreateDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableCreateDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableCreateDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:39:09.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\MappingConfig.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\MappingConfig.cs",
+              "RelativeToolTip": "SistemaComercialContable\\MappingConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:37:12.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AsientoContableRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\AsientoContableRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\AsientoContableRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\AsientoContableRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\AsientoContableRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:43:12.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CatalogoCuentasDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\CatalogoCuentasDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\CatalogoCuentasDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\CatalogoCuentasDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\CatalogoCuentasDAO.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAArwD0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:31:07.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AsientosContablesService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\AsientosContablesService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\AsientosContables\\AsientosContablesService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\AsientosContablesService.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\AsientosContables\\AsientosContablesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:26:46.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\App.config",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\App.config",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\App.config",
+              "RelativeToolTip": "SistemaComercialContableAPP\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-14T13:21:23.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAApwPkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:43:42.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormsAsientosContables.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\AsientosContables\\FormsAsientosContables.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:23:06.242Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CatalogoCuentaCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\CatalogoCuenta\\CatalogoCuentaCreateDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\CatalogoCuenta\\CatalogoCuentaCreateDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\CatalogoCuenta\\CatalogoCuentaCreateDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\CatalogoCuenta\\CatalogoCuentaCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:50:31.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DetalleAsientoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:42:39.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\ApiResponse.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:46:24.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DetalleAsientoCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoCreateDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoCreateDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoCreateDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\DetalleAsientoCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:41:02.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AsientoContableDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:41:39.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DetalleAsientoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\AsientosContbales\\DetalleAsientoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:00:19.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AsientoContableCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableCreateDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableCreateDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableCreateDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\AsientoContable\\AsientoContableCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:40:28.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AsientoContableDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\AsientosContbales\\AsientoContableDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:59:56.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IAsientoContableRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\IAsientoContableRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\IAsientoContableRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\IAsientoContableRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\IAsientoContableRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:35:01.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAsientoContableService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\IAsientoContableService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\Interfaces\\IAsientoContableService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\IAsientoContableService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\Interfaces\\IAsientoContableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:29:40Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IAsientoContableDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\IAsientoContableDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\Interfaces\\IAsientoContableDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\IAsientoContableDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\Interfaces\\IAsientoContableDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:21:23.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AsientosContable.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\AsientosContable.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Models\\AsientosContable.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\AsientosContable.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Models\\AsientosContable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:00:34.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ActualizarStockConfigDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockConfigDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockConfigDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockConfigDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockConfigDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:07:05.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\ProductoRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\ProductoRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\ProductoRepository.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAkwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:27:53.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ActualizarStockConfigDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\ActualizarStockConfigDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Inventario\\ActualizarStockConfigDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\ActualizarStockConfigDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Inventario\\ActualizarStockConfigDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:16:24.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FormCatalogoPorSucursal.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAgwP0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:44:27.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ProductoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\ProductoDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\ProductoDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\ProductoDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\ProductoDAO.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAowMsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:39:20.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ActualizarStockMinMaxDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockMinMaxDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockMinMaxDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockMinMaxDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\ActualizarStockMinMaxDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:34:36.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\ProductoService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\ProductoService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAQwI4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:26:36.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwFsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:26:53.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FormCatalogoPorSucursal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:59:44.959Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "FormCajas.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Cajas\\FormCajas.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\Cajas\\FormCajas.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Cajas\\FormCajas.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\Cajas\\FormCajas.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:05:51.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "FormCatalogoPorSucursal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.Designer.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.Designer.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\Inventario\\FormCatalogoPorSucursal.Designer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:00:07.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FormControldeUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Control de Usuarios\\FormControldeUsuarios.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Forms\\Control de Usuarios\\FormControldeUsuarios.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Forms\\Control de Usuarios\\FormControldeUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Forms\\Control de Usuarios\\FormControldeUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:39:37.733Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "InventarioSucursalDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\InventarioSucursalDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Inventario\\InventarioSucursalDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\InventarioSucursalDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Inventario\\InventarioSucursalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:15:22.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "InventarioSucursalDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\InventarioSucursalDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\InventarioSucursalDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\InventarioSucursalDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\InventarioSucursalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:35:06.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "InicializarStockDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\InicializarStockDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\InicializarStockDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\InicializarStockDto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\InicializarStockDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:34:49.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IProductoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\IProductoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\IProductoRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\IProductoRepository.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Repository\\Interfaces\\IProductoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:33:16.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "InicializarStockDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\InicializarStockDto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Inventario\\InicializarStockDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\InicializarStockDto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Inventario\\InicializarStockDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:16:03.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\IProductoService.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Services\\Interfaces\\IProductoService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Services\\Interfaces\\IProductoService.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Services\\Interfaces\\IProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:27:51.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IProductoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\IProductoDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\Interfaces\\IProductoDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\Interfaces\\IProductoDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\Interfaces\\IProductoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:16:36.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\Producto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DTO\\Inventario\\Producto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DTO\\Inventario\\Producto.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DTO\\Inventario\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:26:03.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CajaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\CajaDAO.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\DAO\\CajaDAO.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\DAO\\CajaDAO.cs",
+              "RelativeToolTip": "SistemaComercialContable\\DAO\\CajaDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:55:54.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\Productos.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Models\\Productos.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\Productos.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Models\\Productos.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:24:30.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\Producto.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\Producto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContableAPP\\Models\\Dto\\Producto\\Producto.cs",
+              "RelativeToolTip": "SistemaComercialContableAPP\\Models\\Dto\\Producto\\Producto.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:27:34.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "KardexInventario.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\KardexInventario.cs",
+              "RelativeDocumentMoniker": "SistemaComercialContable\\Models\\KardexInventario.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\UNI\\2026\\Base de Datos II\\Examen\\Version2\\SistemaComercialContable\\SistemaComercialContable\\Models\\KardexInventario.cs",
+              "RelativeToolTip": "SistemaComercialContable\\Models\\KardexInventario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:38:01.37Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
